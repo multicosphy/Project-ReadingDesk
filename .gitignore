@@ -1,0 +1,23 @@
+# Keep data outside the source tree.
+*
+!/.gitignore
+!/.gitattributes
+!/desk.py
+!/extract.py
+!/zotero.py
+!/example.py
+!/README*.md
+!/LICENSE
+!/AGENTS.md
+!/tests/
+!/tests/test_*.py
+!/docs/
+!/docs/*.md
+!/docs/*.svg
+!/docs/*.png
+!/skills/
+!/skills/reading-desk/
+!/skills/reading-desk/SKILL.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/check.yml
