@@ -33,4 +33,4 @@ Before asking to archive, recheck the draft against the selected originals: does
 
 Only after the user explicitly approves archiving this draft, run `python desk.py publish "LIBRARY" ITEM_ID`, then `python desk.py check "LIBRARY"`. `publish` creates a note in `Notes/` and updates `Home.md`; it does not upload anything. `check` is read-only and checks index consistency and whether recorded sources still exist. Report both outcomes. If either command fails, say what was written, if known; do not retry blindly or overwrite a manually modified index. Approval to save a draft does not authorize archiving.
 
-See the [setup and command guide](../../docs/guide.md) and [reading practices and prompts](../../docs/reading.md).
+Installing this skill alone does not install the CLI. If the user has no copy of desk.py, explain that the library needs the separate ReadingDesk application. Do not download or install it on their behalf. Offer a chat-only reading of the material they supplied instead. In a full checkout, the guides are in docs/guide.md and docs/reading.md beside the program tree.

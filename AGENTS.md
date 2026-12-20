@@ -11,6 +11,7 @@ ReadingDesk is a local reading queue and Markdown library. Notes link back to ev
 - `desk.py` implements the CLI, library layout, and note history.
 - `extract.py` extracts text and source locations from local files. `zotero.py` reads tagged Zotero metadata over loopback.
 - `example.py` creates the fictional demo. `tests/` contains the `unittest` suite. `docs/` contains the reader documentation.
+- `skills/readingdesk-paper-reader` works from supplied text alone. Keep it independent of the CLI, unlike `skills/reading-desk`, the library companion.
 
 ## Environment and setup
 
@@ -24,6 +25,7 @@ Run these from the repository root. Use a fresh path outside the repository for 
 python -X utf8 -m unittest discover -s tests -v
 python -X utf8 desk.py demo ../demo
 python -X utf8 desk.py check ../demo
+python -X utf8 package_reader.py ../paper-reader.zip
 ```
 
 ## Architecture and conventions
@@ -32,7 +34,7 @@ Keep `scan --dry-run`, `read`, and `check` read-only. Preserve source identity, 
 
 ## Change boundaries
 
-Keep real libraries, personal paths, account data, and credentials outside the repository. Use fictional examples. Do not fetch external document resources or open Zotero attachments through the CLI. Keep Zotero access on loopback, read-only, and scoped to the configured tag for top-level items.
+Keep real libraries, personal paths, account data, and credentials outside the repository. Use fictional fixtures. For published reading examples, cite public sources without bundling papers. The standalone ZIP includes only the reader instructions and MIT license. Do not fetch external document resources or open Zotero attachments through the CLI. Keep Zotero access on loopback, read-only, and scoped to the configured tag for top-level items.
 
 ## Verification requirements
 

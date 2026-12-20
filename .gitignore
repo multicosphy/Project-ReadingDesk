@@ -18,6 +18,9 @@
 !/skills/
 !/skills/reading-desk/
 !/skills/reading-desk/SKILL.md
+!/skills/readingdesk-paper-reader/
+!/skills/readingdesk-paper-reader/SKILL.md
+!/package_reader.py
 !/.github/
 !/.github/workflows/
 !/.github/workflows/check.yml
